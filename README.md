@@ -2,18 +2,13 @@
 
 A Minecraft mod about starting with nothing and working your way up. It is written in Rust for Horizon and tries to follow real life as closely as Minecraft allows: how heavy things are, where they form, and how they behave.
 
+**Version 0**. Version 1 will be the first one that is ready to play.
+
 > **Early test version.** Many parts are missing, and worlds may break between versions. Do not use it in a world you care about.
 
 ## Why vanilla content is turned off
 
 Vanilla crafting recipes, mobs and structures are off on purpose, and the Nether and the End are closed. Ascend Protocol is building its own from the ground up, and the vanilla versions would let you skip that. New ones are added step by step, so some things are simply missing for now.
-
-## Controls
-
-| Key | What it does |
-|---|---|
-| G | Open the menu |
-| V | Place the held item on the ground |
 
 ## What you need
 
