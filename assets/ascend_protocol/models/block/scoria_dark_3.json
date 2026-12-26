@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "ascend_protocol:block/scoria_dark_3"
+  }
+}

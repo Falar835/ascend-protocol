@@ -1,0 +1,106 @@
+{
+  "variants": {
+    "look=1": [
+      {
+        "model": "ascend_protocol:block/ground_stick_1"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_1",
+        "y": 270
+      }
+    ],
+    "look=2": [
+      {
+        "model": "ascend_protocol:block/ground_stick_2"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_2",
+        "y": 270
+      }
+    ],
+    "look=3": [
+      {
+        "model": "ascend_protocol:block/ground_stick_3"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_3",
+        "y": 270
+      }
+    ],
+    "look=4": [
+      {
+        "model": "ascend_protocol:block/ground_stick_4"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_4",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_4",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_4",
+        "y": 270
+      }
+    ],
+    "look=5": [
+      {
+        "model": "ascend_protocol:block/ground_stick_5"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_5",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_5",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_5",
+        "y": 270
+      }
+    ],
+    "look=6": [
+      {
+        "model": "ascend_protocol:block/ground_stick_6"
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_6",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_6",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/ground_stick_6",
+        "y": 270
+      }
+    ]
+  }
+}

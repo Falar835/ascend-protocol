@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ascend_protocol:block/natural_salt_bottom",
+    "side": "ascend_protocol:block/salted_dirt_side_4",
+    "bottom": "minecraft:block/dirt"
+  }
+}

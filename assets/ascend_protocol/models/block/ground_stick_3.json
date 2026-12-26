@@ -1,0 +1,145 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "all": "ascend_protocol:block/ground_stick",
+    "particle": "ascend_protocol:block/ground_stick"
+  },
+  "elements": [
+    {
+      "from": [
+        1.0,
+        0,
+        8.5
+      ],
+      "to": [
+        13.0,
+        1,
+        9.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            14,
+            3
+          ],
+          "texture": "#all"
+        },
+        "north": {
+          "uv": [
+            2,
+            2,
+            14,
+            3
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            14,
+            3
+          ],
+          "texture": "#all"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#all"
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#all"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7,
+          0,
+          9
+        ],
+        "axis": "y",
+        "angle": -22.5
+      }
+    },
+    {
+      "from": [
+        3.6,
+        0,
+        8.7
+      ],
+      "to": [
+        4.4,
+        0.8,
+        11.7
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            2.8,
+            5
+          ],
+          "texture": "#all"
+        },
+        "north": {
+          "uv": [
+            2,
+            2,
+            2.8,
+            2.8
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            2.8,
+            2.8
+          ],
+          "texture": "#all"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            5,
+            2.8
+          ],
+          "texture": "#all"
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            5,
+            2.8
+          ],
+          "texture": "#all"
+        }
+      },
+      "rotation": {
+        "origin": [
+          4,
+          0,
+          10.2
+        ],
+        "axis": "y",
+        "angle": -22.5
+      }
+    }
+  ]
+}

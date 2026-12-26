@@ -1,0 +1,462 @@
+{
+  "variants": {
+    "ridge=0,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_2"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_3"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_3",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_4"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_4",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_4",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_4",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_5"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_5",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_5",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_5",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_6"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_6",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_6",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_6",
+        "y": 270
+      }
+    ],
+    "ridge=1,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_1_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_1_2"
+      }
+    ],
+    "ridge=2,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_2_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_2_2"
+      }
+    ],
+    "ridge=3,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_3_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_3_2"
+      }
+    ],
+    "ridge=4,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_4_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_4_2"
+      }
+    ],
+    "ridge=5,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_5_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_5_2"
+      }
+    ],
+    "ridge=6,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_6_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_6_2"
+      }
+    ],
+    "ridge=7,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_7_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_7_2"
+      }
+    ],
+    "ridge=8,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_8_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_8_2"
+      }
+    ],
+    "ridge=9,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_9_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_9_2"
+      }
+    ],
+    "ridge=10,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_10_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_10_2"
+      }
+    ],
+    "ridge=11,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_11_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_11_2"
+      }
+    ],
+    "ridge=12,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_12_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_12_2"
+      }
+    ],
+    "ridge=13,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_13_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_13_2"
+      }
+    ],
+    "ridge=14,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_14_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_14_2"
+      }
+    ],
+    "ridge=15,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_15_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_ridge_15_2"
+      }
+    ],
+    "ridge=0,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_2"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_3"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_3",
+        "y": 270
+      }
+    ],
+    "ridge=1,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_1_1"
+      }
+    ],
+    "ridge=2,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_2_1"
+      }
+    ],
+    "ridge=3,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_3_1"
+      }
+    ],
+    "ridge=4,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_4_1"
+      }
+    ],
+    "ridge=5,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_5_1"
+      }
+    ],
+    "ridge=6,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_6_1"
+      }
+    ],
+    "ridge=7,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_7_1"
+      }
+    ],
+    "ridge=8,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_8_1"
+      }
+    ],
+    "ridge=9,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_9_1"
+      }
+    ],
+    "ridge=10,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_10_1"
+      }
+    ],
+    "ridge=11,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_11_1"
+      }
+    ],
+    "ridge=12,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_12_1"
+      }
+    ],
+    "ridge=13,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_13_1"
+      }
+    ],
+    "ridge=14,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_14_1"
+      }
+    ],
+    "ridge=15,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_wet_ridge_15_1"
+      }
+    ],
+    "ridge=clean,wet=false": [
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 270
+      }
+    ],
+    "ridge=clean,wet=true": [
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_3",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4"
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/natural_salt_clean_4",
+        "y": 270
+      }
+    ]
+  }
+}

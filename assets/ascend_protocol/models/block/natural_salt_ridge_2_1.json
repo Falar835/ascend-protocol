@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "ascend_protocol:block/natural_salt_ridge_2_1",
+    "side": "ascend_protocol:block/natural_salt_side_3",
+    "bottom": "ascend_protocol:block/natural_salt_bottom"
+  }
+}

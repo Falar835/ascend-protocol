@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ascend_protocol:block/crude_table"
+    }
+  }
+}

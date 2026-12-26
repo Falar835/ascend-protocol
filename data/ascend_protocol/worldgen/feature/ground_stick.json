@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "1"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "2"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "3"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "4"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "5"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "ascend_protocol:ground_stick",
+          "properties": {
+            "look": "6"
+          }
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

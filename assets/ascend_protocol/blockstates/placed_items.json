@@ -1,0 +1,119 @@
+{
+  "variants": {
+    "snow=0": {
+      "model": "ascend_protocol:block/nothing"
+    },
+    "snow=1": [
+      {
+        "model": "ascend_protocol:block/snow_new_1_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_1_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_1_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_1_4"
+      }
+    ],
+    "snow=2": [
+      {
+        "model": "ascend_protocol:block/snow_new_2_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_2_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_2_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_2_4"
+      }
+    ],
+    "snow=3": [
+      {
+        "model": "ascend_protocol:block/snow_new_3_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_3_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_3_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_3_4"
+      }
+    ],
+    "snow=4": [
+      {
+        "model": "ascend_protocol:block/snow_new_4_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_4_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_4_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_4_4"
+      }
+    ],
+    "snow=5": [
+      {
+        "model": "ascend_protocol:block/snow_new_5_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_5_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_5_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_5_4"
+      }
+    ],
+    "snow=6": [
+      {
+        "model": "ascend_protocol:block/snow_new_6_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_6_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_6_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_6_4"
+      }
+    ],
+    "snow=7": [
+      {
+        "model": "ascend_protocol:block/snow_new_7_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_7_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_7_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_7_4"
+      }
+    ],
+    "snow=8": [
+      {
+        "model": "ascend_protocol:block/snow_new_8_1"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_8_2"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_8_3"
+      },
+      {
+        "model": "ascend_protocol:block/snow_new_8_4"
+      }
+    ]
+  }
+}

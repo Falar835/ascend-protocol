@@ -1,0 +1,68 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "all": "ascend_protocol:block/ground_stick",
+    "particle": "ascend_protocol:block/ground_stick"
+  },
+  "elements": [
+    {
+      "from": [
+        2.5,
+        0,
+        7.5
+      ],
+      "to": [
+        13.5,
+        1,
+        8.5
+      ],
+      "faces": {
+        "up": {
+          "uv": [
+            2,
+            2,
+            13,
+            3
+          ],
+          "texture": "#all"
+        },
+        "north": {
+          "uv": [
+            2,
+            2,
+            13,
+            3
+          ],
+          "texture": "#all"
+        },
+        "south": {
+          "uv": [
+            2,
+            2,
+            13,
+            3
+          ],
+          "texture": "#all"
+        },
+        "east": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#all"
+        },
+        "west": {
+          "uv": [
+            2,
+            2,
+            3,
+            3
+          ],
+          "texture": "#all"
+        }
+      }
+    }
+  ]
+}

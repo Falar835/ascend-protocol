@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "ascend_protocol:block/natural_snow_1"
+      },
+      {
+        "model": "ascend_protocol:block/natural_snow_2"
+      },
+      {
+        "model": "ascend_protocol:block/natural_snow_3"
+      },
+      {
+        "model": "ascend_protocol:block/natural_snow_4"
+      },
+      {
+        "model": "ascend_protocol:block/natural_snow_5"
+      },
+      {
+        "model": "ascend_protocol:block/natural_snow_6"
+      }
+    ]
+  }
+}

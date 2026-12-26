@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "ascend_protocol:salt_block"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "ascend_protocol:blocks/salt_block"
+}

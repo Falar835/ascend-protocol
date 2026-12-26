@@ -1,0 +1,98 @@
+{
+  "variants": {
+    "shade=red": [
+      {
+        "model": "ascend_protocol:block/scoria_red_1"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_2"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_3"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_red_3",
+        "y": 270
+      }
+    ],
+    "shade=dark": [
+      {
+        "model": "ascend_protocol:block/scoria_dark_1"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_1",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_1",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_1",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_2"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_2",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_2",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_2",
+        "y": 270
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_3"
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_3",
+        "y": 90
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_3",
+        "y": 180
+      },
+      {
+        "model": "ascend_protocol:block/scoria_dark_3",
+        "y": 270
+      }
+    ]
+  }
+}
