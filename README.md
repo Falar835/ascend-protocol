@@ -4,23 +4,9 @@ A Minecraft mod about starting with nothing and working your way up. It is writt
 
 > **Early test version.** Many parts are missing, and worlds may break between versions. Do not use it in a world you care about.
 
-## What is in it
+## Why vanilla content is turned off
 
-**World**
-- Its own world type, "Ascend", with 22 biomes placed by land shape, temperature and rain
-- Rivers, streams and stepped waterfalls that only run downhill, with a current that carries you
-- Volcanoes in six forms, live or extinct, with lava pipes and magma chambers underground
-- Salt flats, polar ice with crevasses and icebergs, and snow that follows the temperature
-
-**Survival**
-- Bare hands cannot break wood or stone. Start with pebbles, a sharp stone and a crude axe
-- Items have weight
-- Trees fall over when you cut them
-- Water you carry in a bucket does not multiply. Only the world's own water refills
-
-**Turned off on purpose**
-- All vanilla crafting recipes, mobs and structures
-- The Nether and the End
+Vanilla crafting recipes, mobs and structures are off on purpose, and the Nether and the End are closed. Ascend Protocol is building its own from the ground up, and the vanilla versions would let you skip that. New ones are added step by step, so some things are simply missing for now.
 
 ## Controls
 
